@@ -13,10 +13,10 @@ const Footer: React.FC<FooterProps> = ({ onAppointmentClick, onJoinClick }) => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="md:col-span-2 pr-12">
             <h3 className="text-white text-xl font-bold mb-6">
-              低空经济展厅平台
+              閞飞翔低空经济展厅平台
             </h3>
             <p className="max-w-md leading-relaxed text-slate-400">
-              虹桥长三角低空经济展贸中心致力于构建低空经济产业链生态圈，为政府、企业、资本提供高效的撮合与展示平台。
+              閞飞翔低空经济会客厅致力于构建低空经济产业链生态圈，为政府、企业、资本提供高效的撮合与展示平台。
             </p>
           </div>
           
@@ -37,7 +37,7 @@ const Footer: React.FC<FooterProps> = ({ onAppointmentClick, onJoinClick }) => {
             <ul className="space-y-4 text-sm leading-relaxed">
               <li className="flex flex-col">
                 <span className="text-slate-500">客服热线：</span>
-                <span className="text-slate-300">400-888-2025</span>
+                <span className="text-slate-300">18516330891</span>
               </li>
               <li className="flex flex-col">
                 <span className="text-slate-500">展厅地址：</span>
@@ -45,14 +45,14 @@ const Footer: React.FC<FooterProps> = ({ onAppointmentClick, onJoinClick }) => {
               </li>
               <li className="flex flex-col">
                 <span className="text-slate-500">工作时间：</span>
-                <span className="text-slate-300">周一至周日 09:00 - 18:00</span>
+                <span className="text-slate-300">周一至周五 09:00 - 18:00</span>
               </li>
             </ul>
           </div>
         </div>
         
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-xs tracking-wide">
-          <p className="text-slate-500">© 2025 虹桥长三角低空经济展贸中心 版权所有</p>
+          <p className="text-slate-500">© 2025 閞飞翔低空经济会客厅 版权所有</p>
           <div className="flex space-x-6">
             <a href="#" className="hover:text-white transition-colors">隐私政策</a>
             <a href="#" className="hover:text-white transition-colors">服务条款</a>
