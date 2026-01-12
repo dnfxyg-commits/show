@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>低空经济展厅 - 演示版</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-effect border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-10 h-10 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-xl flex items-center justify-center text-white font-bold">
+                    低
+                </div>
+                <span class="text-xl font-bold">虹桥低空经济展贸中心</span>
+            </div>
+            <nav class="hidden md:flex gap-8">
+                <a href="#home" class="text-slate-700 hover:text-blue-600 transition-colors font-medium">首页</a>
+                <a href="#enterprises" class="text-slate-700 hover:text-blue-600 transition-colors font-medium">入驻企业</a>
+                <a href="#news" class="text-slate-700 hover:text-blue-600 transition-colors font-medium">新闻动态</a>
+                <a href="#contact" class="text-slate-700 hover:text-blue-600 transition-colors font-medium">联系我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 bg-slate-900">
+            <img src="image_1.jpg" alt="Exhibition Hall" class="w-full h-full object-cover opacity-50"
+                onerror="this.style.display='none'">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl animate-fade-in">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                虹桥长三角<br /><span class="text-blue-400">低空经济展贸中心</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-300 mb-8 max-w-3xl mx-auto font-light">
+                开启低空飞行新纪元，汇聚全球顶尖eVTOL及工业级无人机企业，展示未来三维立体交通蓝图。
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#enterprises"
+                    class="px-8 py-4 bg-blue-600 text-white font-semibold rounded-full hover:bg-blue-700 transition-all">
+                    探索展厅 →
+                </a>
+                <button
+                    class="px-8 py-4 bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 backdrop-blur-md transition-all">
+                    查看视频介绍
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">关于本展厅</h2>
+                <div class="w-16 h-1 bg-blue-600 mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-600 max-w-2xl mx-auto text-lg">
+                    展厅坐落于虹桥核心区，展示面积超过5000平方米，通过实机展示、全息投影与数字孪生技术，为参观者打造沉浸式的低空经济体验。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-slate-50 hover:shadow-xl transition-all border border-slate-100">
+                    <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">技术前沿</h3>
+                    <p class="text-slate-600">展示最新的垂直起降技术、分布式电推进系统及自研飞控算法。</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-slate-50 hover:shadow-xl transition-all border border-slate-100">
+                    <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">安全可靠</h3>
+                    <p class="text-slate-600">所有入驻产品均经过严格适航测试，覆盖工业、物流与载人全维度场景。</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-slate-50 hover:shadow-xl transition-all border border-slate-100">
+                    <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">场景赋能</h3>
+                    <p class="text-slate-600">打通"最后一公里"物资运送，提供高效率、低成本的空中物流解决方案。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enterprises Section -->
+    <section id="enterprises" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">入驻明星企业</h2>
+                <p class="text-slate-500 text-lg">汇聚行业翘楚，共筑低空梦想</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 峰飞航空 -->
+                <div
+                    class="group relative h-96 rounded-3xl overflow-hidden cursor-pointer shadow-xl border border-slate-100 hover:shadow-2xl transition-all">
+                    <img src="image_1.jpg" alt="峰飞航空"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'400\'%3E%3Crect fill=\'%23ddd\' width=\'400\' height=\'400\'/%3E%3Ctext fill=\'%23999\' x=\'50%25\' y=\'50%25\' text-anchor=\'middle\' dy=\'.3em\' font-size=\'24\'%3E峰飞航空%3C/text%3E%3C/svg%3E'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 text-white w-full">
+                        <div
+                            class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-4 font-bold text-lg">
+                            AF</div>
+                        <h3 class="text-3xl font-bold mb-2">峰飞航空 (AutoFlight)</h3>
+                        <p class="text-slate-300 font-light mb-6">引领城市空中交通</p>
+                        <div class="text-white/80 group-hover:text-blue-400 transition-colors">查看企业空间 →</div>
+                    </div>
+                </div>
+
+                <!-- 开飞翔 -->
+                <div
+                    class="group relative h-96 rounded-3xl overflow-hidden cursor-pointer shadow-xl border border-slate-100 hover:shadow-2xl transition-all">
+                    <img src="image_6.jpg" alt="开飞翔"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'400\'%3E%3Crect fill=\'%23ddd\' width=\'400\' height=\'400\'/%3E%3Ctext fill=\'%23999\' x=\'50%25\' y=\'50%25\' text-anchor=\'middle\' dy=\'.3em\' font-size=\'24\'%3E开飞翔%3C/text%3E%3C/svg%3E'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 text-white w-full">
+                        <div
+                            class="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center mb-4 font-bold text-lg">
+                            BS</div>
+                        <h3 class="text-3xl font-bold mb-2">开飞翔 (BIAN SOAR)</h3>
+                        <p class="text-slate-300 font-light mb-6">专注电动智能航空飞行器</p>
+                        <div class="text-white/80 group-hover:text-blue-400 transition-colors">查看企业空间 →</div>
+                    </div>
+                </div>
+
+                <!-- 海蜂航空 -->
+                <div
+                    class="group relative h-96 rounded-3xl overflow-hidden cursor-pointer shadow-xl border border-slate-100 hover:shadow-2xl transition-all">
+                    <img src="image_2.jpg" alt="海蜂航空"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'400\'%3E%3Crect fill=\'%23ddd\' width=\'400\' height=\'400\'/%3E%3Ctext fill=\'%23999\' x=\'50%25\' y=\'50%25\' text-anchor=\'middle\' dy=\'.3em\' font-size=\'24\'%3E海蜂航空%3C/text%3E%3C/svg%3E'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 text-white w-full">
+                        <div
+                            class="w-12 h-12 bg-cyan-600 rounded-xl flex items-center justify-center mb-4 font-bold text-lg">
+                            SB</div>
+                        <h3 class="text-3xl font-bold mb-2">海蜂航空 (Seabee)</h3>
+                        <p class="text-slate-300 font-light mb-6">水陆两栖飞机的引导者</p>
+                        <div class="text-white/80 group-hover:text-blue-400 transition-colors">查看企业空间 →</div>
+                    </div>
+                </div>
+
+                <!-- 牧羽天航 -->
+                <div
+                    class="group relative h-96 rounded-3xl overflow-hidden cursor-pointer shadow-xl border border-slate-100 hover:shadow-2xl transition-all">
+                    <img src="image_8.jpg" alt="牧羽天航"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'400\'%3E%3Crect fill=\'%23ddd\' width=\'400\' height=\'400\'/%3E%3Ctext fill=\'%23999\' x=\'50%25\' y=\'50%25\' text-anchor=\'middle\' dy=\'.3em\' font-size=\'24\'%3E牧羽天航%3C/text%3E%3C/svg%3E'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 text-white w-full">
+                        <div
+                            class="w-12 h-12 bg-purple-600 rounded-xl flex items-center justify-center mb-4 font-bold text-lg">
+                            MY</div>
+                        <h3 class="text-3xl font-bold mb-2">牧羽天航 (Mu Yu)</h3>
+                        <p class="text-slate-300 font-light mb-6">大载重物流无人机先驱</p>
+                        <div class="text-white/80 group-hover:text-blue-400 transition-colors">查看企业空间 →</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">新闻动态</h2>
+                <p class="text-slate-500 text-lg">关注低空经济最新进展</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="bg-slate-50 rounded-2xl overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="image_1.jpg" alt="News" class="w-full h-48 object-cover"
+                        onerror="this.style.display='none'">
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-blue-600 uppercase">政策法规</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3">民航局印发《低空经济适航审定指南》</h3>
+                        <p class="text-slate-600 text-sm mb-4">为进一步规范低空经济飞行器的安全性，民航局正式发布新版指南...</p>
+                        <time class="text-xs text-slate-400">2025-05-12</time>
+                    </div>
+                </article>
+
+                <article class="bg-slate-50 rounded-2xl overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="image_3.jpg" alt="News" class="w-full h-48 object-cover"
+                        onerror="this.style.display='none'">
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-green-600 uppercase">行业进展</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3">虹桥国际枢纽低空航线正式首飞</h3>
+                        <p class="text-slate-600 text-sm mb-4">连接虹桥商务区与周边产业园的物流航线完成首飞测试...</p>
+                        <time class="text-xs text-slate-400">2025-05-10</time>
+                    </div>
+                </article>
+
+                <article class="bg-slate-50 rounded-2xl overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="image_2.jpg" alt="News" class="w-full h-48 object-cover"
+                        onerror="this.style.display='none'">
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-purple-600 uppercase">企业动态</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3">峰飞航空宣布完成C轮1亿美元融资</h3>
+                        <p class="text-slate-600 text-sm mb-4">本轮融资将主要用于盛世龙系列eVTOL的量产筹备...</p>
+                        <time class="text-xs text-slate-400">2025-05-08</time>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">联系我们</h2>
+                    <p class="text-slate-300 mb-8">欢迎预约参观或洽谈合作</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                                📍</div>
+                            <div>
+                                <p class="font-semibold">地址</p>
+                                <p class="text-slate-400">上海市虹桥核心区（具体地址待公布）</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                                📧</div>
+                            <div>
+                                <p class="font-semibold">邮箱</p>
+                                <p class="text-slate-400">contact@example.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                                📞</div>
+                            <div>
+                                <p class="font-semibold">电话</p>
+                                <p class="text-slate-400">+86 21 1234 5678</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="您的姓名"
+                            class="w-full px-4 py-3 bg-slate-800 rounded-lg text-white placeholder-slate-500 focus:ring-2 focus:ring-blue-600 outline-none">
+                        <input type="email" placeholder="您的邮箱"
+                            class="w-full px-4 py-3 bg-slate-800 rounded-lg text-white placeholder-slate-500 focus:ring-2 focus:ring-blue-600 outline-none">
+                        <textarea placeholder="留言内容" rows="4"
+                            class="w-full px-4 py-3 bg-slate-800 rounded-lg text-white placeholder-slate-500 focus:ring-2 focus:ring-blue-600 outline-none"></textarea>
+                        <button type="submit"
+                            class="w-full px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; 2026 虹桥长三角低空经济展贸中心. 保留所有权利。</p>
+            <p class="mt-2 text-sm">本网站为演示版本</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Animate on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+
+</html>

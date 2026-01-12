@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理后台 - 虹桥低空经济展贸中心</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50">
+
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-10 h-10 bg-gradient-to-br from-blue-600 to-purple-600 rounded-xl flex items-center justify-center text-white font-bold">
+                    低
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-slate-800">虹桥低空经济展贸中心</h1>
+                    <p class="text-sm text-slate-500">管理后台</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="text-right">
+                    <p class="text-sm font-medium text-slate-700" id="username-display">加载中...</p>
+                    <p class="text-xs text-slate-500" id="role-display">---</p>
+                </div>
+                <button id="logout-btn"
+                    class="px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors text-sm font-medium">
+                    登出
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="max-w-7xl mx-auto px-4 py-8">
+
+        <!-- 欢迎卡片 -->
+        <div class="bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-8 text-white mb-8">
+            <h2 class="text-3xl font-bold mb-2">欢迎回来！</h2>
+            <p class="text-purple-100">这是您的管理控制面板</p>
+        </div>
+
+        <!-- 统计卡片 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">🏢</span>
+                    </div>
+                </div>
+                <p class="text-2xl font-bold text-slate-800" id="stat-enterprises">--</p>
+                <p class="text-sm text-slate-500">入驻企业</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">📰</span>
+                    </div>
+                </div>
+                <p class="text-2xl font-bold text-slate-800" id="stat-news">--</p>
+                <p class="text-sm text-slate-500">新闻动态</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">📅</span>
+                    </div>
+                </div>
+                <p class="text-2xl font-bold text-slate-800" id="stat-appointments">--</p>
+                <p class="text-sm text-slate-500">预约记录</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">📝</span>
+                    </div>
+                </div>
+                <p class="text-2xl font-bold text-slate-800" id="stat-applications">--</p>
+                <p class="text-sm text-slate-500">入驻申请</p>
+            </div>
+
+        </div>
+
+        <!-- 快速操作 -->
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-200">
+            <h3 class="text-xl font-bold text-slate-800 mb-6">快速操作</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <a href="#"
+                    class="p-6 border-2 border-slate-200 rounded-lg hover:border-purple-600 hover:shadow-md transition-all group">
+                    <div class="text-4xl mb-3">🏢</div>
+                    <h4 class="font-semibold text-slate-800 group-hover:text-purple-600 mb-1">管理企业</h4>
+                    <p class="text-sm text-slate-500">查看和编辑入驻企业信息</p>
+                </a>
+                <a href="#"
+                    class="p-6 border-2 border-slate-200 rounded-lg hover:border-blue-600 hover:shadow-md transition-all group">
+                    <div class="text-4xl mb-3">📰</div>
+                    <h4 class="font-semibold text-slate-800 group-hover:text-blue-600 mb-1">发布新闻</h4>
+                    <p class="text-sm text-slate-500">添加和管理新闻动态</p>
+                </a>
+                <a href="#"
+                    class="p-6 border-2 border-slate-200 rounded-lg hover:border-green-600 hover:shadow-md transition-all group">
+                    <div class="text-4xl mb-3">📊</div>
+                    <h4 class="font-semibold text-slate-800 group-hover:text-green-600 mb-1">查看数据</h4>
+                    <p class="text-sm text-slate-500">访问统计和数据分析</p>
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // API配置
+        const API_BASE_URL = 'http://localhost:5000';
+
+        // 获取token
+        const token = localStorage.getItem('auth_token');
+        const userInfo = JSON.parse(localStorage.getItem('user_info') || '{}');
+
+        // 检查是否已登录
+        if (!token) {
+            window.location.href = 'login.html';
+        }
+
+        // 显示用户信息
+        document.getElementById('username-display').textContent = userInfo.username || '未知用户';
+        const roleMap = {
+            'admin': '管理员',
+            'editor': '编辑',
+            'viewer': '查看者'
+        };
+        document.getElementById('role-display').textContent = roleMap[userInfo.role] || userInfo.role;
+
+        // 验证token
+        async function verifyToken() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/auth/verify`, {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+
+                if (!response.ok) {
+                    throw new Error('Token验证失败');
+                }
+
+                const data = await response.json();
+                if (!data.success || !data.data.valid) {
+                    throw new Error('Token无效');
+                }
+
+            } catch (error) {
+                console.error('验证失败:', error);
+                localStorage.removeItem('auth_token');
+                localStorage.removeItem('user_info');
+                window.location.href = 'login.html';
+            }
+        }
+
+        // 加载统计数据
+        async function loadStats() {
+            try {
+                // 加载企业数量
+                const enterprisesRes = await fetch(`${API_BASE_URL}/api/enterprises`);
+                const enterprisesData = await enterprisesRes.json();
+                document.getElementById('stat-enterprises').textContent =
+                    enterprisesData.data?.length || 0;
+
+                // 加载新闻数量
+                const newsRes = await fetch(`${API_BASE_URL}/api/news`);
+                const newsData = await newsRes.json();
+                document.getElementById('stat-news').textContent =
+                    newsData.data?.length || 0;
+
+                // 这里可以继续加载其他统计数据
+                document.getElementById('stat-appointments').textContent = '--';
+                document.getElementById('stat-applications').textContent = '--';
+
+            } catch (error) {
+                console.error('加载统计数据失败:', error);
+            }
+        }
+
+        // 登出
+        document.getElementById('logout-btn').addEventListener('click', async () => {
+            try {
+                await fetch(`${API_BASE_URL}/api/auth/logout`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+            } catch (error) {
+                console.error('登出请求失败:', error);
+            } finally {
+                // 无论API调用成功与否，都清除本地数据并跳转
+                localStorage.removeItem('auth_token');
+                localStorage.removeItem('user_info');
+                window.location.href = 'login.html';
+            }
+        });
+
+        // 页面加载时执行
+        window.addEventListener('DOMContentLoaded', () => {
+            verifyToken();
+            loadStats();
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+vwen/
+env/
+.env
+
+# 前端构建与依赖
+node_modules/
+dist/
+.DS_Store
+
+# IDE相关
+.vscode/
+.idea/
+
+# 项目特定
+backend/.env
+diagnosis.md
+walkthrough.md
+implementation_plan.md
+login_guide.md
+*.log
